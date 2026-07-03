@@ -1,0 +1,50 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  margin: 60px auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 8px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input, button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+}
+
+button {
+  cursor: pointer;
+}
+
+.card {
+  padding: 12px;
+  margin-bottom: 16px;
+  background: #f9f9f9;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+}
+
+.erro {
+  color: #b00020;
+}
